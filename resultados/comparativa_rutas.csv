@@ -1,0 +1,97 @@
+consulta,origen,destino,algoritmo,tiempo_min,paradas,nodos_explorados,tiempo_ejec_us
+0,Goya,Lista,BFS,1.5,1,6,1.92
+0,Goya,Lista,Dijkstra,1.5,1,3,0.909
+1,Príncipe Pío,Sol,BFS,4.5,2,6,0.505
+1,Príncipe Pío,Sol,Dijkstra,4.5,2,8,0.808
+2,Alonso Martínez,Velázquez,BFS,5,3,18,0.607
+2,Alonso Martínez,Velázquez,Dijkstra,5,3,15,1.313
+4,Tribunal,Sevilla,BFS,4.5,3,18,0.505
+4,Tribunal,Sevilla,Dijkstra,4.5,3,11,1.01
+5,Tribunal,Cuatro Caminos,BFS,7,4,22,0.606
+5,Tribunal,Cuatro Caminos,Dijkstra,7,4,27,1.515
+6,Estrecho,Ópera,BFS,14.5,5,20,0.606
+6,Estrecho,Ópera,Dijkstra,13,8,31,2.122
+7,Rubén Darío,Ventas,BFS,9,4,31,0.909
+7,Rubén Darío,Ventas,Dijkstra,8.5,4,34,2.526
+8,Plaza de España,Bilbao,BFS,7,4,21,0.606
+8,Plaza de España,Bilbao,Dijkstra,6.5,4,18,1.212
+9,Legazpi,Embajadores,BFS,8.5,2,8,0.303
+9,Legazpi,Embajadores,Dijkstra,6.5,3,9,0.707
+10,Valdeacederas,Estrecho,BFS,3,2,5,0.202
+10,Valdeacederas,Estrecho,Dijkstra,3,2,4,0.303
+11,Lago,Alonso Martínez,BFS,12,6,47,1.111
+11,Lago,Alonso Martínez,Dijkstra,11.5,6,28,1.717
+12,Avenida de América,Nuevos Ministerios,BFS,4.5,1,4,0.202
+12,Avenida de América,Nuevos Ministerios,Dijkstra,4.5,1,8,0.607
+13,Tirso de Molina,Plaza de Castilla,BFS,15,7,54,1.414
+13,Tirso de Molina,Plaza de Castilla,Dijkstra,15,7,58,3.334
+14,Gran Vía,Batán,BFS,11.5,5,44,1.01
+14,Gran Vía,Batán,Dijkstra,11,5,51,3.435
+15,Sol,Callao,BFS,1.5,1,6,0.202
+15,Sol,Callao,Dijkstra,1.5,1,5,0.505
+16,Puente de Vallecas,Plaza de España,BFS,17,7,45,1.213
+16,Puente de Vallecas,Plaza de España,Dijkstra,16.5,9,41,2.424
+17,Quevedo,Plaza de Castilla,BFS,10,4,25,0.708
+17,Quevedo,Plaza de Castilla,Dijkstra,10,4,33,1.919
+18,Banco de España,Valdeacederas,BFS,22,9,59,1.414
+18,Banco de España,Valdeacederas,Dijkstra,18.5,9,60,3.435
+19,Pacífico,Quevedo,BFS,20.5,7,60,1.213
+19,Pacífico,Quevedo,Dijkstra,17.5,8,53,2.727
+20,Plaza de España,Príncipe de Vergara,BFS,10.5,6,49,1.112
+20,Plaza de España,Príncipe de Vergara,Dijkstra,10.5,6,38,2.222
+21,Bilbao,Tetuán,BFS,10,6,44,1.01
+21,Bilbao,Tetuán,Dijkstra,10,6,42,2.526
+22,Pacífico,Lago,BFS,17,4,31,0.606
+22,Pacífico,Lago,Dijkstra,16.5,6,48,1.819
+23,Manuel Becerra,Antón Martín,BFS,13.5,5,33,0.808
+23,Manuel Becerra,Antón Martín,Dijkstra,13.5,8,43,2.727
+24,Ópera,Cuatro Caminos,BFS,11.5,3,29,0.606
+24,Ópera,Cuatro Caminos,Dijkstra,10,6,42,2.424
+25,Lista,Callao,BFS,11.5,7,56,1.212
+25,Lista,Callao,Dijkstra,11.5,7,28,1.818
+26,Sol,Goya,BFS,8.5,5,45,1.011
+26,Sol,Goya,Dijkstra,8.5,5,40,2.424
+27,San Bernardo,Lago,BFS,11,4,29,0.707
+27,San Bernardo,Lago,Dijkstra,10,5,41,2.223
+28,Ventura Rodríguez,Santo Domingo,BFS,7,4,19,0.606
+28,Ventura Rodríguez,Santo Domingo,Dijkstra,6.5,4,17,1.111
+29,Tetuán,Rubén Darío,BFS,10.5,4,9,0.303
+29,Tetuán,Rubén Darío,Dijkstra,10,5,15,0.909
+30,Plaza de España,Palos de la Frontera,BFS,9,4,28,0.707
+30,Plaza de España,Palos de la Frontera,Dijkstra,9,4,33,1.718
+31,Gran Vía,Ópera,BFS,3.5,2,9,0.303
+31,Gran Vía,Ópera,Dijkstra,3,2,9,0.707
+32,Estrecho,Plaza de Castilla,BFS,5,3,6,0.202
+32,Estrecho,Plaza de Castilla,Dijkstra,5,3,6,0.404
+34,Príncipe Pío,Moncloa,BFS,3.5,1,3,0.101
+34,Príncipe Pío,Moncloa,Dijkstra,3.5,1,5,0.404
+35,Diego de León,Príncipe de Vergara,BFS,5.5,3,15,0.505
+35,Diego de León,Príncipe de Vergara,Dijkstra,5,3,10,0.707
+36,Puente de Vallecas,Plaza de Castilla,BFS,21,6,39,0.809
+36,Puente de Vallecas,Plaza de Castilla,Dijkstra,21,6,54,2.525
+37,Cuatro Caminos,Antón Martín,BFS,16.5,6,50,1.112
+37,Cuatro Caminos,Antón Martín,Dijkstra,13,8,43,2.525
+38,Delicias,Estación del Arte,BFS,5,2,5,0.202
+38,Delicias,Estación del Arte,Dijkstra,5,2,7,0.606
+39,Sevilla,Palos de la Frontera,BFS,9,4,23,0.606
+39,Sevilla,Palos de la Frontera,Dijkstra,7,4,25,1.415
+40,Iglesia,Plaza de España,BFS,15.5,5,31,0.808
+40,Iglesia,Plaza de España,Dijkstra,8.5,5,30,1.919
+41,Noviciado,Avenida de América,BFS,11.5,6,49,1.01
+41,Noviciado,Avenida de América,Dijkstra,11.5,6,47,2.525
+42,Tetuán,Gran Vía,BFS,15.5,7,36,0.909
+42,Tetuán,Gran Vía,Dijkstra,13,8,22,1.414
+43,Pirámides,Príncipe de Vergara,BFS,18,5,30,0.707
+43,Pirámides,Príncipe de Vergara,Dijkstra,14,8,42,2.425
+44,Atocha,Gran Vía,BFS,10.5,4,27,0.606
+44,Atocha,Gran Vía,Dijkstra,8,5,17,1.111
+45,Embajadores,Serrano,BFS,19,7,58,1.111
+45,Embajadores,Serrano,Dijkstra,11.5,7,44,2.828
+46,Puente de Vallecas,Banco de España,BFS,16,6,37,0.707
+46,Puente de Vallecas,Banco de España,Dijkstra,16,6,36,1.616
+47,Quevedo,Tirso de Molina,BFS,9.5,6,36,0.91
+47,Quevedo,Tirso de Molina,Dijkstra,9.5,6,30,1.818
+48,Canal,Argüelles,BFS,9.5,3,12,0.303
+48,Canal,Argüelles,Dijkstra,6,3,14,0.909
+49,Sol,Valdeacederas,BFS,15.5,7,58,1.111
+49,Sol,Valdeacederas,Dijkstra,15.5,7,60,3.232
